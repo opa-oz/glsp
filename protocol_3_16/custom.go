@@ -3,7 +3,7 @@ package protocol
 import (
 	"encoding/json"
 
-	"github.com/tliron/glsp"
+	"github.com/opa-oz/glsp"
 )
 
 type CustomRequestHandler struct {

@@ -1,4 +1,4 @@
-module github.com/tliron/glsp
+module github.com/opa-oz/glsp
 
 go 1.22
 

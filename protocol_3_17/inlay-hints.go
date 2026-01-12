@@ -1,8 +1,8 @@
 package protocol
 
 import (
-	"github.com/tliron/glsp"
-	protocol316 "github.com/tliron/glsp/protocol_3_16"
+	"github.com/opa-oz/glsp"
+	protocol316 "github.com/opa-oz/glsp/protocol_3_16"
 )
 
 const MethodTextDocumentInlayHint = protocol316.Method("textDocument/inlayHint")
